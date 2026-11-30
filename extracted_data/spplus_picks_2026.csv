@@ -815,3 +815,13 @@ sheet_week,week,date,away,home,neutral_listed,sp_proj_winner,sp_proj_margin,sp_s
 13,13,28-Nov,Texas State,Utah State,False,Texas State,14.1,Texas State -7,Texas State,7.1,52.5,over,1.3
 13,13,28-Nov,Oregon State,Fresno State,False,Fresno State,1.9,Fresno State -2.5,Oregon State,0.6,56.5,over,2.3
 13,13,28-Nov,Sacramento State,Hawai'i,False,Hawai'i,17.7,Hawaii -13.5,Hawai'i,4.2,38.5,over,4.4
+14,14,4-Dec,Jacksonville State,Liberty,False,Liberty,17.1,Liberty -13.5,Liberty,3.6,52.5,under,-0.4
+14,14,4-Dec,Louisiana Tech,Georgia Southern,False,Georgia Southern,6.5,Georgia Southern -3.5,Georgia Southern,3.0,50.5,over,2.2
+14,14,4-Dec,San Diego State,Boise State,False,Boise State,21.6,Boise State -16.5,Boise State,5.1,57.5,over,0.7
+14,14,4-Dec,Texas Tech,Utah,True,Utah,2.3,Utah -2.5,Texas Tech,0.2,60.5,under,-2.3
+14,14,4-Dec,North Dakota State,New Mexico,False,New Mexico,6.3,New Mexico -7,North Dakota State,0.7,41.5,over,1.0
+14,14,5-Dec,Toledo,Buffalo,True,Toledo,11.9,Toledo -7,Toledo,4.9,49.5,under,-2.3
+14,14,5-Dec,Wake Forest,Miami,True,Miami,0.7,Miami-FL -3,Wake Forest,2.3,58.5,under,-0.8
+14,14,5-Dec,Texas,Georgia,True,Georgia,10.4,Georgia -9.5,Georgia,0.9,44.5,over,2.4
+14,14,5-Dec,Indiana,UCLA,True,Indiana,4.9,Indiana -13.5,UCLA,8.6,39.5,over,3.8
+14,14,5-Dec,North Texas,UTSA,False,UTSA,4.4,UTSA -7.5,North Texas,3.1,53.5,over,8.2
