@@ -763,13 +763,13 @@ week,game_id,date,away,home,open_home_margin,close_home_margin,line_move,sgpn_ho
 13,401864548,2026-11-29,Nevada,UNLV,4.5,3.5,-1.0,0,3,True,,Nevada,UNLV,Nevada,2,1,3,Nevada,20.0,UNLV
 13,401856874,2026-11-29,Baylor,Houston,4.5,3.5,-1.0,2,0,True,,Houston,Houston,Baylor,2,1,3,Houston,3.0,Baylor
 13,401860927,2026-11-29,Oregon State,Fresno State,1.5,1.5,0.0,3,0,True,,Oregon State,Fresno State,,1,1,2,,-28.0,Oregon State
-14,401869535,2026-12-04,Jacksonville State,Liberty,12.5,13.5,1.0,0,0,False,,Liberty,Jacksonville State,Liberty,2,1,3,Liberty,,
-14,401869542,2026-12-05,San Diego State,Boise State,15.5,15.5,0.0,0,0,False,,Boise State,Boise State,,2,0,2,Boise State,,
-14,401869536,2026-12-05,Toledo,Buffalo,-7.5,-8.0,-0.5,0,0,False,,Toledo,Toledo,Toledo,3,0,3,Toledo,,
-14,401869545,2026-12-05,Texas,Georgia,9.0,9.5,0.5,0,0,False,,Georgia,Texas,Georgia,2,1,3,Georgia,,
+14,401869535,2026-12-04,Jacksonville State,Liberty,12.5,13.0,0.5,0,0,False,,Liberty,Jacksonville State,Liberty,2,1,3,Liberty,,
+14,401869542,2026-12-05,San Diego State,Boise State,15.5,16.5,1.0,0,0,False,,Boise State,San Diego State,Boise State,2,1,3,Boise State,,
+14,401869536,2026-12-05,Toledo,Buffalo,-7.5,-7.5,0.0,0,0,False,,Toledo,Toledo,,2,0,2,Toledo,,
+14,401869545,2026-12-05,Texas,Georgia,9.0,8.5,-0.5,0,0,False,,Georgia,Texas,Texas,2,1,3,Texas,,
 14,401874049,2026-12-05,North Dakota State,New Mexico,6.5,7.0,0.5,0,0,False,,North Dakota State,New Mexico,New Mexico,2,1,3,New Mexico,,
-14,401858318,2026-12-05,Wake Forest,Miami,3.0,3.0,0.0,0,0,False,,Wake Forest,Miami,,1,1,2,,,
-14,401869546,2026-12-05,Louisiana Tech,Georgia Southern,3.5,3.0,-0.5,0,0,False,,Georgia Southern,Georgia Southern,Louisiana Tech,2,1,3,Georgia Southern,,
+14,401858318,2026-12-05,Wake Forest,Miami,3.0,3.5,0.5,0,0,False,,Wake Forest,Miami,Miami,2,1,3,Miami,,
+14,401869546,2026-12-05,Louisiana Tech,Georgia Southern,3.5,2.5,-1.0,0,0,False,,Georgia Southern,Georgia Southern,Louisiana Tech,2,1,3,Georgia Southern,,
 14,401869533,2026-12-05,Texas Tech,Utah,2.5,2.5,0.0,0,0,False,,Texas Tech,Texas Tech,,2,0,2,Texas Tech,,
-14,401869534,2026-12-06,Indiana,UCLA,-14.0,-13.5,0.5,0,0,False,,UCLA,UCLA,UCLA,3,0,3,UCLA,,
-14,401869532,2026-12-06,North Texas,UTSA,7.5,7.5,0.0,0,0,False,,North Texas,North Texas,,2,0,2,North Texas,,
+14,401869534,2026-12-06,UCLA,Indiana,13.5,14.0,0.5,0,0,False,,UCLA,UCLA,Indiana,2,1,3,UCLA,,
+14,401869532,2026-12-06,North Texas,UTSA,7.5,7.0,-0.5,0,0,False,,North Texas,North Texas,North Texas,3,0,3,North Texas,,
