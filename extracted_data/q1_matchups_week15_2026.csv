@@ -1,0 +1,2 @@
+game_id,start_utc,away,home,neutral,away_q1_proj,home_q1_proj,home_q1_margin,market_home_q1_margin,home_pts_for,home_pts_against,home_games,home_q1_for,home_q1_against,home_rz_td,home_rz_td_allowed,away_pts_for,away_pts_against,away_games,away_q1_for,away_q1_against,away_rz_td,away_rz_td_allowed,edge_team,p_lead_7,p_lead_10,p_lead_14
+401862844,2026-12-12T20:00,Navy,Army,True,5.0,6.0,1.0,,30.1,23.2,11,7.3,5.4,0.765,0.6,29.9,30.4,11,5.6,5.4,0.706,0.667,Army,0.291,0.128,0.073
